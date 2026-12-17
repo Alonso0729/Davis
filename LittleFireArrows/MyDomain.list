@@ -33,6 +33,8 @@ DOMAIN-SUFFIX,bytescm.com
 DOMAIN-SUFFIX,pglstatp-toutiao.com
 DOMAIN-SUFFIX,ctobsnssdk.com
 DOMAIN-SUFFIX,romielf.com
+DOMAIN-SUFFIX,windowsupdate.com
+DOMAIN-SUFFIX,148668.xyz
 DOMAIN-KEYWORD,wechat
 DOMAIN-KEYWORD,weixin
 DOMAIN-KEYWORD,52bus
@@ -78,3 +80,5 @@ DOMAIN-KEYWORD,bytescm
 DOMAIN-KEYWORD,pglstatp
 DOMAIN-KEYWORD,ctobsnssdk
 DOMAIN-KEYWORD,romielf
+DOMAIN-KEYWORD,windowsupdate
+DOMAIN-KEYWORD,freeone

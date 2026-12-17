@@ -238,6 +238,7 @@ const rules = [
   "DOMAIN-SUFFIX,romielf.com,全局直连",
   "DOMAIN-SUFFIX,windowsupdate.com,全局直连",
   "DOMAIN-SUFFIX,flash.homes,全局直连",
+  "DOMAIN-SUFFIX,148668.xyz,全局直连",
   "DOMAIN-KEYWORD,wechat,全局直连",
   "DOMAIN-KEYWORD,weixin,全局直连",
   "DOMAIN-KEYWORD,microsoft,全局直连",
